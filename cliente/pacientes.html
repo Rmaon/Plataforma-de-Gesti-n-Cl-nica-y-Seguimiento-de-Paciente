@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de pacientes - Clínica</title>
+  <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+
+  <nav class="barra-nav">
+    <div class="nav-logo">🏥 Clínica San Rafael</div>
+    <div class="nav-enlaces">
+      <a href="/panel.html">Panel</a>
+      <a href="/pacientes.html" class="activo">Pacientes</a>
+      <a href="/citas.html">Citas</a>
+      <a href="/historial.html">Historial</a>
+    </div>
+    <div class="nav-usuario">
+      <span id="nombre-usuario"></span>
+      <button id="btn-cerrar-sesion" class="btn btn-pequeno btn-secundario">Salir</button>
+    </div>
+  </nav>
+
+  <main class="contenido-principal">
+
+    <div class="cabecera-seccion">
+      <h1>Pacientes</h1>
+      <input type="text" id="buscar-paciente" placeholder="Buscar por nombre o DNI..." class="input-busqueda">
+    </div>
+
+    <!-- Tabla de pacientes -->
+    <section class="seccion">
+      <div class="tabla-contenedor">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th>Nombre completo</th>
+              <th>DNI</th>
+              <th>Fecha nacimiento</th>
+              <th>Teléfono</th>
+              <th>Email</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="tabla-pacientes-body">
+            <tr><td colspan="6" class="vacio">Cargando...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Formulario nuevo/editar paciente (oculto para médicos) -->
+    <section class="seccion" id="seccion-nuevo-paciente">
+      <div class="tarjeta-formulario">
+        <h2 id="titulo-formulario">Nuevo paciente</h2>
+        <input type="hidden" id="paciente-id">
+        <form id="formulario-paciente">
+          <div class="grid-dos-columnas">
+            <div class="campo">
+              <label>Nombre *</label>
+              <input type="text" id="paciente-nombre" required>
+            </div>
+            <div class="campo">
+              <label>Apellidos *</label>
+              <input type="text" id="paciente-apellidos" required>
+            </div>
+            <div class="campo">
+              <label>DNI / NIE</label>
+              <input type="text" id="paciente-dni" placeholder="12345678A">
+            </div>
+            <div class="campo">
+              <label>Fecha de nacimiento</label>
+              <input type="date" id="paciente-nacimiento">
+            </div>
+            <div class="campo">
+              <label>Teléfono</label>
+              <input type="tel" id="paciente-telefono" placeholder="600 000 000">
+            </div>
+            <div class="campo">
+              <label>Email</label>
+              <input type="email" id="paciente-email">
+            </div>
+          </div>
+          <div class="campo">
+            <label>Dirección</label>
+            <input type="text" id="paciente-direccion">
+          </div>
+          <div class="fila-botones">
+            <button type="submit" class="btn btn-primario">Guardar</button>
+            <button type="button" id="btn-cancelar-edicion" class="btn btn-secundario">Cancelar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="/js/comun.js"></script>
+  <script src="/js/pacientes.js"></script>
+</body>
+</html>

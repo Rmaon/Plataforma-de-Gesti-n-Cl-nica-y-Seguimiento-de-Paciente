@@ -1,0 +1,230 @@
+[
+  {
+    "_id": "6a10a3ff6b4fd0e350d1a7bb",
+    "pacienteId": 1,
+    "entradas": [
+      {
+        "fecha": "2026-05-16T09:36:17.000Z",
+        "medicoId": 2,
+        "observaciones": "Paciente con tensión 145/90. Refiere cefaleas ocasionales.",
+        "diagnostico": "Hipertensión arterial grado I",
+        "tratamiento": "Enalapril 10mg/día. Dieta hiposódica. Revisión en 1 semana."
+      },
+      {
+        "fecha": "2026-05-19T11:18:48.000Z",
+        "medicoId": 2,
+        "observaciones": "TA 138/85 tras inicio de medicación. Mejora moderada.",
+        "diagnostico": "HTA — evolución favorable",
+        "tratamiento": "Mantener Enalapril 10mg. Aumentar actividad física. Control en 3 días."
+      },
+      {
+        "fecha": "2026-05-21T09:47:14.000Z",
+        "medicoId": 2,
+        "observaciones": "TA 128/80. Buen control. Refiere menos cefaleas.",
+        "diagnostico": "HTA — buen control farmacológico",
+        "tratamiento": "Continuar Enalapril 10mg. Próxima revisión en 1 mes."
+      },
+      {
+        "fecha": "2026-05-16T12:38:23.000Z",
+        "medicoId": 4,
+        "observaciones": "Holter 24h sin arritmias significativas. FC media 72 lpm.",
+        "diagnostico": "Holter dentro de parámetros normales",
+        "tratamiento": "No precisa tratamiento adicional. Control anual."
+      }
+    ]
+  },
+  {
+    "_id": "6a10a3ff6b4fd0e350d1a7bc",
+    "pacienteId": 2,
+    "entradas": [
+      {
+        "fecha": "2026-05-16T10:18:19.000Z",
+        "medicoId": 2,
+        "observaciones": "Dolor lumbar L4-L5 de 3 meses de evolución. Sin irradiación.",
+        "diagnostico": "Lumbalgia mecánica crónica",
+        "tratamiento": "Ibuprofeno 600mg/8h con comidas 10 días. Fisioterapia 2 semanas."
+      },
+      {
+        "fecha": "2026-05-17T09:47:55.000Z",
+        "medicoId": 2,
+        "observaciones": "Leve mejoría con AINEs. Inicio fisioterapia esta semana.",
+        "diagnostico": "Lumbalgia mecánica — mejoría parcial",
+        "tratamiento": "Reducir ibuprofeno a 400mg. Continuar fisioterapia."
+      },
+      {
+        "fecha": "2026-05-20T11:36:14.000Z",
+        "medicoId": 2,
+        "observaciones": "Analítica: glucosa 102, colesterol 210, triglicéridos 158. Rango normal.",
+        "diagnostico": "Analítica general sin hallazgos patológicos",
+        "tratamiento": "Recomendaciones dietéticas. Próxima analítica en 6 meses."
+      }
+    ]
+  },
+  {
+    "_id": "6a10a3ff6b4fd0e350d1a7bd",
+    "pacienteId": 3,
+    "entradas": [
+      {
+        "fecha": "2026-05-16T10:42:27.000Z",
+        "medicoId": 4,
+        "observaciones": "ECG: ritmo sinusal, sin alteraciones. QT normal.",
+        "diagnostico": "Electrocardiograma normal",
+        "tratamiento": "Control anual. Continuar tratamiento habitual."
+      },
+      {
+        "fecha": "2026-05-20T09:39:54.000Z",
+        "medicoId": 4,
+        "observaciones": "Marcapasos funcionando correctamente. Batería al 78%. Umbral estable.",
+        "diagnostico": "Marcapasos en correcto funcionamiento",
+        "tratamiento": "Revisión en 6 meses o antes si síntomas."
+      },
+      {
+        "fecha": "2026-05-21T11:36:25.000Z",
+        "medicoId": 2,
+        "observaciones": "Glucemia basal 108. Control aceptable.",
+        "diagnostico": "Prediabetes — control estable",
+        "tratamiento": "Continuar dieta. Metformina 500mg si sube de 110 en próxima analítica."
+      }
+    ]
+  },
+  {
+    "_id": "6a10a3ff6b4fd0e350d1a7be",
+    "pacienteId": 4,
+    "entradas": [
+      {
+        "fecha": "2026-05-16T11:10:27.000Z",
+        "medicoId": 4,
+        "observaciones": "Primera consulta. Palpitaciones episódicas desde hace 2 meses. ECG sinusal.",
+        "diagnostico": "Palpitaciones a estudio — probable extrasistolia benigna",
+        "tratamiento": "Holter 24h programado. Evitar cafeína y alcohol."
+      },
+      {
+        "fecha": "2026-05-20T10:06:30.000Z",
+        "medicoId": 2,
+        "observaciones": "Cefalea hemicraneal derecha 6 horas. Sin aura. Fotofobia leve.",
+        "diagnostico": "Crisis migrañosa sin aura",
+        "tratamiento": "Sumatriptán 50mg en crisis. Ibuprofeno 600mg si leve. Diario de cefaleas."
+      }
+    ]
+  },
+  {
+    "_id": "6a10a3ff6b4fd0e350d1a7bf",
+    "pacienteId": 5,
+    "entradas": [
+      {
+        "fecha": "2026-05-19T09:40:41.000Z",
+        "medicoId": 2,
+        "observaciones": "Glucemia basal 168. HbA1c 7.2%. Episodios de hipoglucemia matutina.",
+        "diagnostico": "Diabetes mellitus tipo 2 — control subóptimo",
+        "tratamiento": "Ajuste insulina glargina: reducir dosis nocturna a 18UI."
+      },
+      {
+        "fecha": "2026-05-21T10:17:32.000Z",
+        "medicoId": 4,
+        "observaciones": "Ecocardiograma: FEVI 60%. Sin valvulopatías. Cardiopatía hipertensiva leve.",
+        "diagnostico": "Cardiopatía hipertensiva leve — función preservada",
+        "tratamiento": "Mantener antihipertensivos. Control ecocardiográfico en 1 año."
+      }
+    ]
+  },
+  {
+    "_id": "6a10a3ff6b4fd0e350d1a7c0",
+    "pacienteId": 6,
+    "entradas": [
+      {
+        "fecha": "2026-05-17T10:06:26.000Z",
+        "medicoId": 4,
+        "observaciones": "FA paroxística conocida. Último episodio hace 3 semanas. Bien controlada.",
+        "diagnostico": "FA paroxística — control farmacológico adecuado",
+        "tratamiento": "Mantener bisoprolol 5mg y acenocumarol. INR objetivo 2-3."
+      },
+      {
+        "fecha": "2026-05-19T12:07:26.000Z",
+        "medicoId": 2,
+        "observaciones": "Síndrome gripal. Fiebre 38.2°C. Tos seca. Sin disnea.",
+        "diagnostico": "Infección respiratoria viral — gripe",
+        "tratamiento": "Paracetamol 1g/8h. Reposo 48h."
+      }
+    ]
+  },
+  {
+    "_id": "6a10a3ff6b4fd0e350d1a7c1",
+    "pacienteId": 7,
+    "entradas": [
+      {
+        "fecha": "2026-05-17T12:37:51.000Z",
+        "medicoId": 4,
+        "observaciones": "Ecocardiograma: dilatación leve AI. FEVI 55%. Sin valvulopatías significativas.",
+        "diagnostico": "Dilatación auricular izquierda leve — seguimiento",
+        "tratamiento": "Control ecocardiográfico en 6 meses. Mantener ARA-II."
+      },
+      {
+        "fecha": "2026-05-19T10:18:24.000Z",
+        "medicoId": 2,
+        "observaciones": "PA 158/95. Mala adherencia terapéutica.",
+        "diagnostico": "HTA — mal control por incumplimiento terapéutico",
+        "tratamiento": "Cambio a Amlodipino 5mg. Educación sanitaria."
+      },
+      {
+        "fecha": "2026-05-21T10:41:00.000Z",
+        "medicoId": 2,
+        "observaciones": "Colesterol total 245, LDL 168. Triglicéridos 190.",
+        "diagnostico": "Hiperlipidemia mixta",
+        "tratamiento": "Inicio Atorvastatina 20mg/noche. Dieta hipolipemiante. Control en 3 meses."
+      }
+    ]
+  },
+  {
+    "_id": "6a10a3ff6b4fd0e350d1a7c2",
+    "pacienteId": 8,
+    "entradas": [
+      {
+        "fecha": "2026-05-19T10:36:33.000Z",
+        "medicoId": 4,
+        "observaciones": "Dolor precordial atípico. ECG sin alteraciones isquémicas. Troponinas negativas.",
+        "diagnostico": "Dolor torácico de origen no cardíaco — probable musculoesquelético",
+        "tratamiento": "Antiinflamatorios tópicos. Radiografía tórax solicitada."
+      }
+    ]
+  },
+  {
+    "_id": "6a10a3ff6b4fd0e350d1a7c3",
+    "pacienteId": 9,
+    "entradas": [
+      {
+        "fecha": "2026-05-20T10:47:21.000Z",
+        "medicoId": 2,
+        "observaciones": "Rodilla con buen rango de movimiento. Cicatriz bien. Sin infección.",
+        "diagnostico": "Meniscectomía artroscópica — evolución favorable",
+        "tratamiento": "Fisioterapia 3x/semana. Carga completa progresiva. Alta cirugía en 2 semanas."
+      },
+      {
+        "fecha": "2026-05-21T12:41:52.000Z",
+        "medicoId": 4,
+        "observaciones": "Prueba de esfuerzo negativa para isquemia. Capacidad funcional normal.",
+        "diagnostico": "Prueba de esfuerzo negativa — bajo riesgo cardiovascular",
+        "tratamiento": "Sin restricciones para actividad física. Control en 2 años."
+      }
+    ]
+  },
+  {
+    "_id": "6a10a3ff6b4fd0e350d1a7c4",
+    "pacienteId": 10,
+    "entradas": [
+      {
+        "fecha": "2026-05-20T11:09:20.000Z",
+        "medicoId": 4,
+        "observaciones": "Holter: extrasistolia ventricular aislada < 1%.",
+        "diagnostico": "Extrasistolia ventricular benigna",
+        "tratamiento": "Sin tratamiento farmacológico. Evitar estimulantes."
+      },
+      {
+        "fecha": "2026-05-21T11:07:02.000Z",
+        "medicoId": 2,
+        "observaciones": "Ansiedad generalizada desde hace 4 meses. GAD-7: 12 puntos (moderada).",
+        "diagnostico": "Trastorno de ansiedad generalizada moderado",
+        "tratamiento": "Derivación a psicología. Sertralina 50mg/día. Revisión en 4 semanas."
+      }
+    ]
+  }
+]

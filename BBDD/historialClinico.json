@@ -1,0 +1,52 @@
+[
+  {
+    "pacienteId": 1,
+    "entradas": [
+      {
+        "fecha": "2025-11-10T10:30:00.000Z",
+        "medicoId": 2,
+        "observaciones": "Paciente acude por revisión anual. Refiere cansancio ocasional. TA 130/85 mmHg.",
+        "diagnostico": "Hipertensión arterial leve. Sin otros hallazgos relevantes.",
+        "tratamiento": "Se pauta enalapril 5mg/día. Revisión en 3 meses. Dieta hiposódica."
+      },
+      {
+        "fecha": "2025-08-22T09:00:00.000Z",
+        "medicoId": 2,
+        "observaciones": "Consulta por proceso gripal. Temperatura 38.2°C. Faringe hiperémica.",
+        "diagnostico": "Síndrome gripal.",
+        "tratamiento": "Reposo 3 días, paracetamol 1g cada 8h si fiebre, hidratación abundante."
+      }
+    ]
+  },
+  {
+    "pacienteId": 2,
+    "entradas": [
+      {
+        "fecha": "2025-12-01T11:00:00.000Z",
+        "medicoId": 2,
+        "observaciones": "Paciente refiere cefaleas frecuentes desde hace 2 semanas, de predominio matutino. Exploración neurológica normal.",
+        "diagnostico": "Cefalea tensional.",
+        "tratamiento": "Ibuprofeno 400mg al inicio del dolor, no más de 3 días a la semana. Técnicas de relajación. Control en un mes."
+      }
+    ]
+  },
+  {
+    "pacienteId": 4,
+    "entradas": [
+      {
+        "fecha": "2025-10-15T10:00:00.000Z",
+        "medicoId": 2,
+        "observaciones": "Seguimiento de HTA. TA controlada 125/80. Paciente cumple tratamiento. Buen estado general.",
+        "diagnostico": "HTA bien controlada con medicación.",
+        "tratamiento": "Continuar con tratamiento actual. Próxima revisión en 6 meses."
+      },
+      {
+        "fecha": "2025-06-03T09:30:00.000Z",
+        "medicoId": 3,
+        "observaciones": "Palpitaciones ocasionales. ECG sinusal normal. Holter 24h pendiente de resultado.",
+        "diagnostico": "Extrasístoles ventriculares benignas. Pendiente confirmación Holter.",
+        "tratamiento": "Control ambulatorio. Evitar cafeína y tabaco. Cita en cardiología en 1 mes."
+      }
+    ]
+  }
+]

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel principal - Clínica</title>
+  <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+
+  <nav class="barra-nav">
+    <div class="nav-logo">🏥 Clínica San Rafael</div>
+    <div class="nav-enlaces">
+      <a href="/panel.html" class="activo">Panel</a>
+      <a href="/pacientes.html">Pacientes</a>
+      <a href="/citas.html">Citas</a>
+      <a href="/historial.html">Historial</a>
+    </div>
+    <div class="nav-usuario">
+      <span id="nombre-usuario"></span>
+      <span class="etiqueta-rol" id="rol-usuario"></span>
+      <button id="btn-cerrar-sesion" class="btn btn-pequeno btn-secundario">Salir</button>
+    </div>
+  </nav>
+
+  <main class="contenido-principal">
+
+    <!-- Tarjetas de resumen -->
+    <section class="tarjetas-resumen">
+      <div class="tarjeta-stat">
+        <div class="stat-numero" id="contador-pendientes">0</div>
+        <div class="stat-etiqueta">Citas pendientes hoy</div>
+      </div>
+      <div class="tarjeta-stat">
+        <div class="stat-numero" id="contador-en-curso">0</div>
+        <div class="stat-etiqueta">En curso ahora</div>
+      </div>
+    </section>
+
+    <!-- Agenda del día -->
+    <section class="seccion">
+      <h2>Agenda de hoy</h2>
+      <div id="agenda-hoy" class="agenda-hoy">
+        <p class="vacio">Cargando...</p>
+      </div>
+    </section>
+
+    <!-- Herramientas de administración (solo admin) -->
+    <section class="seccion" data-rol="admin">
+      <h2>Administración</h2>
+
+      <div class="grid-dos-columnas">
+
+        <div class="tarjeta-formulario">
+          <h3>Crear nuevo médico</h3>
+          <form id="form-crear-medico">
+            <div class="campo">
+              <label>Nombre</label>
+              <input type="text" id="medico-nombre" required>
+            </div>
+            <div class="campo">
+              <label>Apellidos</label>
+              <input type="text" id="medico-apellidos" required>
+            </div>
+            <div class="campo">
+              <label>Email</label>
+              <input type="email" id="medico-email" required>
+            </div>
+            <div class="campo">
+              <label>Contraseña</label>
+              <input type="password" id="medico-contrasena" required>
+            </div>
+            <div class="campo">
+              <label>Especialidad</label>
+              <input type="text" id="medico-especialidad" placeholder="Ej: Cardiología">
+            </div>
+            <button type="submit" class="btn btn-primario">Crear médico</button>
+          </form>
+        </div>
+
+        <div class="tarjeta-formulario">
+          <h3>Crear recepcionista</h3>
+          <form id="form-crear-recepcionista">
+            <div class="campo">
+              <label>Nombre</label>
+              <input type="text" id="recep-nombre" required>
+            </div>
+            <div class="campo">
+              <label>Apellidos</label>
+              <input type="text" id="recep-apellidos" required>
+            </div>
+            <div class="campo">
+              <label>Email</label>
+              <input type="email" id="recep-email" required>
+            </div>
+            <div class="campo">
+              <label>Contraseña</label>
+              <input type="password" id="recep-contrasena" required>
+            </div>
+            <button type="submit" class="btn btn-primario">Crear recepcionista</button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="tarjeta-formulario" style="margin-top: 20px;">
+        <h3>Generar pacientes de prueba</h3>
+        <p class="texto-ayuda">Genera pacientes con datos aleatorios para pruebas.</p>
+        <div class="fila-horizontal">
+          <input type="number" id="cantidad-pacientes" min="1" max="200" value="10" class="input-corto">
+          <button id="btn-generar-pacientes" class="btn btn-primario">Generar</button>
+        </div>
+      </div>
+
+      <!-- Gestión de personal -->
+      <div class="tarjeta-formulario" style="margin-top: 20px;">
+        <div class="personal-cabecera">
+          <h3>Personal registrado</h3>
+          <span id="contador-personal" class="badge-contador"></span>
+        </div>
+        <div id="lista-personal" class="lista-personal">
+          <p class="vacio">Cargando...</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Modal editar usuario -->
+    <div id="modal-editar-usuario" class="modal-fondo" style="display:none;">
+      <div class="modal-contenido">
+        <h3>Editar usuario</h3>
+        <input type="hidden" id="editar-usuario-id">
+        <div class="campo">
+          <label>Nombre</label>
+          <input type="text" id="editar-nombre" required>
+        </div>
+        <div class="campo">
+          <label>Apellidos</label>
+          <input type="text" id="editar-apellidos" required>
+        </div>
+        <div class="campo">
+          <label>Email</label>
+          <input type="email" id="editar-email" required>
+        </div>
+        <div class="campo">
+          <label>Especialidad</label>
+          <input type="text" id="editar-especialidad" placeholder="Solo para médicos">
+        </div>
+        <div class="campo">
+          <label>Nueva contraseña <span style="font-weight:normal;font-size:0.85em">(dejar vacío para no cambiar)</span></label>
+          <input type="password" id="editar-contrasena" placeholder="••••••••">
+        </div>
+        <div class="fila-horizontal" style="margin-top:16px;justify-content:flex-end;gap:8px;">
+          <button id="btn-cancelar-editar" class="btn btn-secundario">Cancelar</button>
+          <button id="btn-guardar-usuario" class="btn btn-primario">Guardar</button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="/js/comun.js"></script>
+  <script src="/js/websocket.js"></script>
+  <script src="/js/panel.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica - Iniciar sesión</title>
+  <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body class="pagina-login">
+
+  <div class="contenedor-login">
+    <div class="logo-clinica">
+      <h1>🏥 Clínica San Rafael</h1>
+      <p>Plataforma de gestión clínica</p>
+    </div>
+
+    <form id="formulario-login" class="formulario-login">
+      <h2>Iniciar sesión</h2>
+
+      <div class="campo">
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" placeholder="correo@ejemplo.com" autocomplete="email" required>
+      </div>
+
+      <div class="campo">
+        <label for="contrasena">Contraseña</label>
+        <input type="password" id="contrasena" placeholder="Tu contraseña" autocomplete="current-password" required>
+      </div>
+
+      <button type="submit" class="btn btn-primario btn-bloque">Entrar</button>
+    </form>
+  </div>
+
+  <script src="/js/comun.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

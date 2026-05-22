@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historial clínico - Clínica</title>
+  <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+
+  <nav class="barra-nav">
+    <div class="nav-logo">🏥 Clínica San Rafael</div>
+    <div class="nav-enlaces">
+      <a href="/panel.html">Panel</a>
+      <a href="/pacientes.html">Pacientes</a>
+      <a href="/citas.html">Citas</a>
+      <a href="/historial.html" class="activo">Historial</a>
+    </div>
+    <div class="nav-usuario">
+      <span id="nombre-usuario"></span>
+      <button id="btn-cerrar-sesion" class="btn btn-pequeno btn-secundario">Salir</button>
+    </div>
+  </nav>
+
+  <main class="contenido-principal">
+
+    <div class="cabecera-seccion">
+      <div>
+        <a href="/historial.html" class="enlace-volver">← Volver a la lista</a>
+        <h1 id="titulo-paciente">Historiales clínicos</h1>
+      </div>
+    </div>
+
+    <!-- Contenido del historial (se rellena con JS) -->
+    <section class="seccion" id="contenido-historial">
+      <p class="vacio">Cargando...</p>
+    </section>
+
+    <!-- Formulario para añadir entrada manual (médico y admin) -->
+    <section class="seccion" id="formulario-nueva-entrada" style="display:none;">
+      <div class="tarjeta-formulario">
+        <h2>Añadir entrada al historial</h2>
+        <form>
+          <div class="campo">
+            <label>Observaciones</label>
+            <textarea id="entrada-observaciones" rows="3" placeholder="Observaciones de la consulta..."></textarea>
+          </div>
+          <div class="campo">
+            <label>Diagnóstico</label>
+            <textarea id="entrada-diagnostico" rows="2" placeholder="Diagnóstico..."></textarea>
+          </div>
+          <div class="campo">
+            <label>Tratamiento</label>
+            <textarea id="entrada-tratamiento" rows="2" placeholder="Tratamiento indicado..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primario">Guardar entrada</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="/js/comun.js"></script>
+  <script src="/js/historial.js"></script>
+</body>
+</html>

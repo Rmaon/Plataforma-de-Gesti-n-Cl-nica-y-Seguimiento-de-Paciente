@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de citas - Clínica</title>
+  <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+
+  <nav class="barra-nav">
+    <div class="nav-logo">🏥 Clínica San Rafael</div>
+    <div class="nav-enlaces">
+      <a href="/panel.html">Panel</a>
+      <a href="/pacientes.html">Pacientes</a>
+      <a href="/citas.html" class="activo">Citas</a>
+      <a href="/historial.html">Historial</a>
+    </div>
+    <div class="nav-usuario">
+      <span id="nombre-usuario"></span>
+      <button id="btn-cerrar-sesion" class="btn btn-pequeno btn-secundario">Salir</button>
+    </div>
+  </nav>
+
+  <main class="contenido-principal">
+
+    <div class="cabecera-seccion">
+      <h1>Citas médicas</h1>
+      <div class="filtros">
+        <select id="filtro-estado" class="select-filtro">
+          <option value="">Todos los estados</option>
+          <option value="pendiente">Pendientes</option>
+          <option value="en_curso">En curso</option>
+          <option value="finalizada">Finalizadas</option>
+          <option value="cancelada">Canceladas</option>
+        </select>
+        <input type="date" id="filtro-fecha" class="input-fecha">
+      </div>
+    </div>
+
+    <!-- Tabla de citas -->
+    <section class="seccion">
+      <div class="tabla-contenedor">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th>Fecha</th>
+              <th>Hora</th>
+              <th>Paciente</th>
+              <th>Médico</th>
+              <th>Motivo</th>
+              <th>Estado</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="tabla-citas-body">
+            <tr><td colspan="7" class="vacio">Cargando...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Formulario nueva cita (oculto para médicos) -->
+    <section class="seccion" id="seccion-nueva-cita">
+      <div class="tarjeta-formulario">
+        <h2>Nueva cita</h2>
+        <form id="formulario-cita">
+          <div class="grid-dos-columnas">
+            <div class="campo">
+              <label>Paciente *</label>
+              <select id="cita-paciente" required>
+                <option value="">Cargando...</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label>Médico *</label>
+              <select id="cita-medico" required>
+                <option value="">Cargando...</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label>Fecha *</label>
+              <input type="date" id="cita-fecha" required>
+            </div>
+            <div class="campo">
+              <label>Hora inicio *</label>
+              <input type="time" id="cita-hora-inicio" required>
+            </div>
+            <div class="campo">
+              <label>Hora fin (estimada)</label>
+              <input type="time" id="cita-hora-fin">
+            </div>
+            <div class="campo">
+              <label>Motivo de la consulta</label>
+              <input type="text" id="cita-motivo" placeholder="Motivo de la cita">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primario">Crear cita</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal para finalizar cita (médico añade notas clínicas) -->
+  <div id="modal-finalizar" class="modal-fondo" style="display:none;">
+    <div class="modal-contenido">
+      <h2>Finalizar cita</h2>
+      <p class="texto-ayuda">Los datos que introduzcas se guardarán en el historial clínico del paciente.</p>
+      <input type="hidden" id="cita-id-finalizar">
+
+      <div class="campo">
+        <label>Observaciones</label>
+        <textarea id="observaciones" rows="3" placeholder="Observaciones de la consulta..."></textarea>
+      </div>
+      <div class="campo">
+        <label>Diagnóstico</label>
+        <textarea id="diagnostico" rows="2" placeholder="Diagnóstico..."></textarea>
+      </div>
+      <div class="campo">
+        <label>Tratamiento indicado</label>
+        <textarea id="tratamiento" rows="2" placeholder="Tratamiento prescrito..."></textarea>
+      </div>
+
+      <div class="fila-botones">
+        <button id="btn-confirmar-finalizar" class="btn btn-exito">Finalizar y guardar</button>
+        <button id="btn-cerrar-modal" class="btn btn-secundario">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/comun.js"></script>
+  <script src="/js/websocket.js"></script>
+  <script src="/js/citas.js"></script>
+</body>
+</html>
